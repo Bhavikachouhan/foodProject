@@ -19,7 +19,7 @@ header{
     background-size: cover;
     background-position: center;
      background-attachment: fixed;
-    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('/resources/css/img/Healthy-Breakfast-Recipes.webp');
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('./img/Healthy-Breakfast-Recipes.webp');
 }
 
 h1{
